@@ -121,3 +121,4 @@ setup_video_dataset.py
 video_inference.py
 scripts/train_cnn_video.py
 scripts/test_video_dataset.py
+data/
